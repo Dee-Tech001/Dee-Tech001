@@ -1,1 +1,53 @@
-# Ultimate
+# Hi there, I'm Ojubuyi Daniel Omotayo (Dee-Tech001) 
+
+### ☁️ Cloud & DevSecOps Engineer | AWS & Kubernetes Specialist
+
+I am a passionate DevOps Engineer focused on building secure, highly available, and automated cloud infrastructure. I specialize in Infrastructure as Code (IaC), CI/CD automation, and implementing DevSecOps best practices to ship software safely and faster.
+
+---
+
+### Tech Stack & Tools
+
+**Cloud & Infrastructure:** 
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazon-aws&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white)
+
+**Orchestration & Containers:** 
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Helm](https://img.shields.io/badge/Helm-0F1689?style=flat-square&logo=helm&logoColor=white)
+
+**CI/CD & DevSecOps:** 
+![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white)
+![Trivy](https://img.shields.io/badge/Trivy-1904DA?style=flat-square&logo=aquasecurity&logoColor=white)
+![SonarQube](https://img.shields.io/badge/SonarQube-4E9BCD?style=flat-square&logo=sonarqube&logoColor=white)
+
+**Monitoring & Observability:** 
+![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white)
+![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white)
+
+---
+
+###  Featured Projects
+
+**[DevSecOps EKS Pipeline](https://github.com/Dee-Tech001/devsecops-eks-pipeline)**
+A production-grade, secure CI/CD pipeline deployed on AWS. 
+*   **Infrastructure:** Multi-AZ VPC & EKS provisioned via modular Terraform with remote S3/DynamoDB state.
+*   **Security:** Integrated Trivy (IaC & Image scanning), SonarQube (SAST), and External Secrets Operator for AWS Secrets Manager.
+*   **Automation:** Jenkins declarative pipeline using Kaniko for daemonless container builds and Helm for deployments.
+*   **Observability:** Self-hosted Prometheus & Grafana with Slack/Gmail alerting.
+
+**[osTicket Helpdesk Deployment](https://github.com/Dee-Tech001/osticket-helpdesk-deployment)**
+Production-grade IT helpdesk deployment on AWS EC2 with osTicket v1.18.1 and Zimbra/Gmail SMTP integration.
+
+**[RabbitMQ Microservices](https://github.com/Dee-Tech001/rabbitmq-microservices)**
+An event-driven microservices architecture built with Node.js, RabbitMQ, and Redis, featuring Kubernetes deployment manifests for local and cloud orchestration.
+
+**[Drupal DevOps](https://github.com/Dee-Tech001/drupal-devops)**
+Automated infrastructure and deployment pipeline for Drupal applications using Terraform and HCL.
+
+---
+
+### Connect with Me
+*   **LinkedIn:** [Ojubuyi Daniel](www.linkedin.com/in/ojubuyi-daniel-76061b27b) 
+*   **Email:** ojubbuyidaniel022@gmail.com

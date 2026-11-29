@@ -50,4 +50,4 @@ Automated infrastructure and deployment pipeline for Drupal applications using T
 
 ### Connect with Me
 *   **LinkedIn:** [Ojubuyi Daniel](www.linkedin.com/in/ojubuyi-daniel-76061b27b) 
-*   **Email:** ojubbuyidaniel022@gmail.com
+*   **Email:** ojubuyidaniel022@gmail.com

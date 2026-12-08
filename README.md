@@ -66,18 +66,54 @@ I am a passionate DevOps Engineer focused on building secure, highly available, 
 
 
 
----
+**Systems & IT Administration:** 
 
-### Certifications
 
-[
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 
-![OCI Foundations Associate](https://brm-workforce.oracle.com/pdf/certview/images/OCI26FNDCFA.png)
 
-](https://catalog-education.oracle.com/pls/certview/sharebadge?id=E46A481C8A1F47DD20B2F19B7B2DBD8CCC54DBCB2F22B0B4D6C344584109C3F3)
 
-**Oracle Cloud Infrastructure Certified Foundations Associate**
-Issued December 2026 · Valid until December 2028 · [Verify credential](https://catalog-education.oracle.com/pls/certview/sharebadge?id=E46A481C8A1F47DD20B2F19B7B2DBD8CCC54DBCB2F22B0B4D6C344584109C3F3)
+
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
+
+
+
+
+![Active Directory](https://img.shields.io/badge/Active_Directory-0078D4?style=flat-square&logo=microsoft&logoColor=white)
+
+
+
+
+![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=flat-square&logo=ansible&logoColor=white)
+
+
+
+**Languages & Frontend:** 
+
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+
+
+
+
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+
+
+
+
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+
+
+
+
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+
+
+
+
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+
+
 
 ---
 
@@ -98,6 +134,15 @@ An event-driven microservices architecture built with Node.js, RabbitMQ, and Red
 
 **[Drupal DevOps](https://github.com/Dee-Tech001/drupal-devops)**
 Automated infrastructure and deployment pipeline for Drupal applications using Terraform and HCL.
+
+---
+
+###  Certifications
+
+<a href="https://catalog-education.oracle.com/pls/certview/sharebadge?id=E46A481C8A1F47DD20B2F19B7B2DBD8CCC54DBCB2F22B0B4D6C344584109C3F3"><img src="https://brm-workforce.oracle.com/pdf/certview/images/OCI26FNDCFA.png" alt="OCI Foundations Associate" width="180"></a>
+
+**Oracle Cloud Infrastructure Certified Foundations Associate**
+Issued December 2026 · Valid until December 2028
 
 ---
 

@@ -8,108 +8,95 @@ I am a passionate DevOps Engineer focused on building secure, highly available, 
 
 ### Tech Stack & Tools
 
-**Cloud & Infrastructure:** 
+**Cloud & Infrastructure:**<br>
 
 
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazon-aws&logoColor=white)
 
-
-
+ 
 
 ![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white)
 
 
 
-**Orchestration & Containers:** 
+**Orchestration & Containers:**<br>
 
 
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
 
-
-
+ 
 
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 
-
-
+ 
 
 ![Helm](https://img.shields.io/badge/Helm-0F1689?style=flat-square&logo=helm&logoColor=white)
 
 
 
-**CI/CD & DevSecOps:** 
+**CI/CD & DevSecOps:**<br>
 
 
 ![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white)
 
-
-
+ 
 
 ![Trivy](https://img.shields.io/badge/Trivy-1904DA?style=flat-square&logo=aquasecurity&logoColor=white)
 
-
-
+ 
 
 ![SonarQube](https://img.shields.io/badge/SonarQube-4E9BCD?style=flat-square&logo=sonarqube&logoColor=white)
 
 
 
-**Monitoring & Observability:** 
+**Monitoring & Observability:**<br>
 
 
 ![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white)
 
-
-
+ 
 
 ![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white)
 
 
 
-**Systems & IT Administration:** 
+**Systems & IT Administration:**<br>
 
 
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 
-
-
+ 
 
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
 
-
-
+ 
 
 ![Active Directory](https://img.shields.io/badge/Active_Directory-0078D4?style=flat-square&logo=microsoft&logoColor=white)
 
-
-
+ 
 
 ![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=flat-square&logo=ansible&logoColor=white)
 
 
 
-**Languages & Frontend:** 
+**Languages & Frontend:**<br>
 
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 
-
-
+ 
 
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 
-
-
+ 
 
 ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
 
-
-
+ 
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 
-
-
+ 
 
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 
@@ -139,10 +126,11 @@ Automated infrastructure and deployment pipeline for Drupal applications using T
 
 ###  Certifications
 
-<a href="https://catalog-education.oracle.com/pls/certview/sharebadge?id=E46A481C8A1F47DD20B2F19B7B2DBD8CCC54DBCB2F22B0B4D6C344584109C3F3"><img src="https://brm-workforce.oracle.com/pdf/certview/images/OCI26FNDCFA.png" alt="OCI Foundations Associate" width="180"></a>
+<a href="https://catalog-education.oracle.com/pls/certview/sharebadge?id=E46A481C8A1F47DD20B2F19B7B2DBD8CCC54DBCB2F22B0B4D6C344584109C3F3"><img src="https://brm-workforce.oracle.com/pdf/certview/images/OCI26FNDCFA.png" alt="Oracle Cloud Infrastructure Certified Foundations Associate" width="180"></a>
 
-**Oracle Cloud Infrastructure Certified Foundations Associate**
-Issued December 2026 · Valid until December 2028
+**Oracle Cloud Infrastructure Certified Foundations Associate**<br>
+Issued by Oracle · December 2026 · Valid until December 2028<br>
+🔗 [Verify credential](https://catalog-education.oracle.com/pls/certview/sharebadge?id=E46A481C8A1F47DD20B2F19B7B2DBD8CCC54DBCB2F22B0B4D6C344584109C3F3)
 
 ---
 
